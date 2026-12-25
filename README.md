@@ -2,9 +2,11 @@
 
 A practical tool for online sellers, built by **Give and Take Bazaar** to help small businesses sell smarter.
 
-## What's in this repository
+## What you get
 
-- `seller-tool.zip` — the Seller Tool package. Download it from this repository and unzip it to get started.
+- **A ready-to-download seller tool** — one package (`seller-tool.zip`), no complicated setup.
+- **Time saved** — practical help for everyday selling work, so you spend less time on routine tasks and more time with customers.
+- **Built for small sellers** — simple, affordable, and made for online sellers and small businesses in India.
 
 ## Getting started
 
