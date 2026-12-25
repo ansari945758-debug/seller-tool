@@ -1,6 +1,6 @@
-# AI10X Seller Tool
+# Give and Take Bazaar — Seller Tool
 
-AI10X Seller Tool — a tool for online sellers, by Give and Take Bazaar.
+A practical tool for online sellers, built by **Give and Take Bazaar** to help small businesses sell smarter.
 
 ## What's in this repository
 
@@ -12,6 +12,9 @@ AI10X Seller Tool — a tool for online sellers, by Give and Take Bazaar.
 2. Unzip the package on your device.
 3. Follow any instructions included inside the package.
 
-## About
+## About Give and Take Bazaar
 
-Part of the Give and Take Bazaar toolkit for small businesses and online sellers in India. More projects: https://github.com/ansari945758-debug
+Give and Take Bazaar builds simple, useful tools and websites for small businesses and online sellers in India.
+
+- GitHub: https://github.com/ansari945758-debug
+- Website repository: https://github.com/ansari945758-debug/giveandtakebazaar
